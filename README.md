@@ -34,10 +34,10 @@ Ostatnia aktualizacja: [2026-12-16]
 
 | Osoba | Rola |
 |---|---|
-| [Krzysztof Mielnik] ([@login](https://github.com/login)) | lider projektu, osoba kontaktowa |
-| [Alicja Butkiewicz] ([@login](https://github.com/login)) | platforma |
-| [Jakub Kotwica] ([@login](https://github.com/login)) | platforma |
-| [Olivier Pogorzelski] ([@login](https://github.com/login)) | elektronika |
+| [Krzysztof Mielnik] ([@login](https://github.com/Panikop)) | lider projektu, osoba kontaktowa |
+| [Alicja Butkiewicz] ([@login](https://github.com/aku033)) | platforma |
+| [Jakub Kotwica] ([@login]((https://github.com/kuba8453)) | platforma |
+| [Olivier Pogorzelski] ([@login](https://github.com/olivierpogorzelski)) | elektronika |
 
 ## Linki
 
