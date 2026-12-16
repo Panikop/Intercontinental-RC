@@ -8,6 +8,7 @@
 <!-- Status: propozycja, w realizacji, zawieszony albo zakończony. -->
 
 ![Zdjęcie projektu](docs/zdjecia/glowne.jpg)
+![Zdjęcie projektu](docs/zdjecia/glowne2.jpg)
 
 <!-- Wrzuć jedno dobre zdjęcie lub render do docs/zdjecia/ i podmień nazwę pliku. -->
 
