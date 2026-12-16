@@ -6,8 +6,8 @@
 | Sterowanie Robotów | semestr zimowy 2026/2027 | w realizacji |
 
 
-!Zdjęcie projektu(docs/zdjecia/glowne.jpg)
-!Zdjęcie projektu(docs/zdjecia/glowne2.png)
+![Zdjęcie projektu](docs/zdjecia/glowne.jpg)
+![Zdjęcie projektu](docs/zdjecia/glowne2.png)
 
 
 ## Cel projektu
